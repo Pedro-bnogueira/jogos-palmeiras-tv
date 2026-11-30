@@ -1,6 +1,6 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-11-29T23:44:33-03:00",
+ "gerado": "2026-11-30T19:40:28-03:00",
  "jogos": [
   {
    "data": "2026-12-02",
@@ -10,7 +10,12 @@
    "campeonato": "Campeonato Brasileiro",
    "fase": "Fase única",
    "estadio": "Nubank Parque",
-   "canais": []
+   "canais": [
+    {
+     "nome": "Premiere",
+     "app": "com.globo.globotv"
+    }
+   ]
   },
   {
    "data": "2026-12-06",
@@ -57,6 +62,86 @@
      "app": "com.globo.globotv"
     }
    ]
+  },
+  {
+   "data": "2027-01-10",
+   "inicio": "2027-01-10T17:00:00-03:00",
+   "mandante": "Capivariano",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Paulista",
+   "fase": "Primeira fase",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-01-13",
+   "inicio": "2027-01-13T17:00:00-03:00",
+   "mandante": "Palmeiras",
+   "visitante": "Santos",
+   "campeonato": "Campeonato Paulista",
+   "fase": "Primeira fase",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-01-17",
+   "inicio": null,
+   "mandante": "Primavera-SP",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Paulista",
+   "fase": "Primeira fase",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-01-20",
+   "inicio": "2027-01-20T17:00:00-03:00",
+   "mandante": "Guarani",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Paulista",
+   "fase": "Primeira fase",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-01-24",
+   "inicio": "2027-01-24T17:00:00-03:00",
+   "mandante": "Palmeiras",
+   "visitante": "Ferroviária",
+   "campeonato": "Campeonato Paulista",
+   "fase": "Primeira fase",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-01-31",
+   "inicio": "2027-01-31T17:00:00-03:00",
+   "mandante": "Palmeiras",
+   "visitante": "Corinthians",
+   "campeonato": "Campeonato Paulista",
+   "fase": "Primeira fase",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-02-06",
+   "inicio": "2027-02-06T17:00:00-03:00",
+   "mandante": "São Paulo",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Paulista",
+   "fase": "Primeira fase",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-02-14",
+   "inicio": "2027-02-14T17:00:00-03:00",
+   "mandante": "Palmeiras",
+   "visitante": "Bragantino",
+   "campeonato": "Campeonato Paulista",
+   "fase": "Primeira fase",
+   "estadio": null,
+   "canais": []
   }
  ]
 }
