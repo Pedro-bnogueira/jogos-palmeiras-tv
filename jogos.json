@@ -1,6 +1,6 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-11-30T19:40:28-03:00",
+ "gerado": "2026-12-02T04:00:08-03:00",
  "jogos": [
   {
    "data": "2026-12-02",
@@ -13,7 +13,8 @@
    "canais": [
     {
      "nome": "Premiere",
-     "app": "com.globo.globotv"
+     "app": "com.globo.globotv",
+     "link": "https://globoplay.globo.com/v/6942216/"
     }
    ]
   },
@@ -46,7 +47,7 @@
   },
   {
    "data": "2026-12-09",
-   "inicio": null,
+   "inicio": "2026-12-09T14:00:00-03:00",
    "mandante": "Palmeiras",
    "visitante": "Toluca",
    "campeonato": "Copa Intercontinental",
@@ -141,6 +142,26 @@
    "campeonato": "Campeonato Paulista",
    "fase": "Primeira fase",
    "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-02-17",
+   "inicio": null,
+   "mandante": "Boca Juniors",
+   "visitante": "Palmeiras",
+   "campeonato": "Recopa Sul-Americana",
+   "fase": "Final",
+   "estadio": "La Bombonera",
+   "canais": []
+  },
+  {
+   "data": "2027-02-24",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Boca Juniors",
+   "campeonato": "Recopa Sul-Americana",
+   "fase": "Final",
+   "estadio": "Nubank Parque",
    "canais": []
   }
  ]
