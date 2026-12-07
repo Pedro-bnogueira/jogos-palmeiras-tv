@@ -1,6 +1,6 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-12-06T14:57:08-03:00",
+ "gerado": "2026-12-06T23:36:50-03:00",
  "jogos": [
   {
    "data": "2026-12-09",
@@ -68,6 +68,16 @@
    "visitante": "Ferroviária",
    "campeonato": "Campeonato Paulista",
    "fase": "Primeira fase",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-01-24",
+   "inicio": null,
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras",
+   "campeonato": "Supercopa do Brasil",
+   "fase": "Final",
    "estadio": null,
    "canais": []
   },
