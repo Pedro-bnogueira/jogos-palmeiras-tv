@@ -1,6 +1,6 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-12-07T19:57:42-03:00",
+ "gerado": "2026-12-08T18:25:34-03:00",
  "jogos": [
   {
    "data": "2026-12-09",
@@ -13,11 +13,13 @@
    "canais": [
     {
      "nome": "Globo",
-     "app": "com.globo.globotv"
+     "app": "com.globo.globotv",
+     "link": "https://globoplay.globo.com/v/14321336/"
     },
     {
      "nome": "SporTV",
-     "app": "com.globo.globotv"
+     "app": "com.globo.globotv",
+     "link": "https://globoplay.globo.com/v/11869976/"
     }
    ]
   },
