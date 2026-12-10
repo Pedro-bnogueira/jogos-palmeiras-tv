@@ -1,25 +1,23 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-12-08T18:25:34-03:00",
+ "gerado": "2026-12-09T21:10:10-03:00",
  "jogos": [
   {
-   "data": "2026-12-09",
-   "inicio": "2026-12-09T14:00:00-03:00",
+   "data": "2026-12-12",
+   "inicio": "2026-12-12T14:00:00-03:00",
    "mandante": "Palmeiras",
-   "visitante": "Toluca",
+   "visitante": "Mamelodi Sundowns",
    "campeonato": "Copa Intercontinental",
-   "fase": "Segunda fase",
+   "fase": "Terceira fase",
    "estadio": "Jassim Bin Hamad",
    "canais": [
     {
      "nome": "Globo",
-     "app": "com.globo.globotv",
-     "link": "https://globoplay.globo.com/v/14321336/"
+     "app": "com.globo.globotv"
     },
     {
      "nome": "SporTV",
-     "app": "com.globo.globotv",
-     "link": "https://globoplay.globo.com/v/11869976/"
+     "app": "com.globo.globotv"
     }
    ]
   },
@@ -65,7 +63,7 @@
   },
   {
    "data": "2027-01-24",
-   "inicio": "2027-01-24T17:00:00-03:00",
+   "inicio": null,
    "mandante": "Palmeiras",
    "visitante": "Ferroviária",
    "campeonato": "Campeonato Paulista",
