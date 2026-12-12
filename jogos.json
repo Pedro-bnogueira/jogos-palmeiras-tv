@@ -1,6 +1,6 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-12-10T23:42:26-03:00",
+ "gerado": "2026-12-11T23:33:12-03:00",
  "jogos": [
   {
    "data": "2026-12-12",
@@ -13,11 +13,13 @@
    "canais": [
     {
      "nome": "Globo",
-     "app": "com.globo.globotv"
+     "app": "com.globo.globotv",
+     "link": "https://globoplay.globo.com/v/14321336/"
     },
     {
      "nome": "SporTV",
-     "app": "com.globo.globotv"
+     "app": "com.globo.globotv",
+     "link": "https://globoplay.globo.com/v/11869976/"
     }
    ]
   },
@@ -64,20 +66,20 @@
   {
    "data": "2027-01-24",
    "inicio": null,
-   "mandante": "Flamengo",
-   "visitante": "Palmeiras",
-   "campeonato": "Supercopa do Brasil",
-   "fase": "Final",
+   "mandante": "Palmeiras",
+   "visitante": "Ferroviária",
+   "campeonato": "Campeonato Paulista",
+   "fase": "Primeira fase",
    "estadio": null,
    "canais": []
   },
   {
    "data": "2027-01-24",
    "inicio": null,
-   "mandante": "Palmeiras",
-   "visitante": "Ferroviária",
-   "campeonato": "Campeonato Paulista",
-   "fase": "Primeira fase",
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras",
+   "campeonato": "Supercopa do Brasil",
+   "fase": "Final",
    "estadio": null,
    "canais": []
   },
