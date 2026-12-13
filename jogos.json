@@ -1,28 +1,7 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-12-11T23:33:12-03:00",
+ "gerado": "2026-12-12T22:15:07-03:00",
  "jogos": [
-  {
-   "data": "2026-12-12",
-   "inicio": "2026-12-12T14:00:00-03:00",
-   "mandante": "Palmeiras",
-   "visitante": "Mamelodi Sundowns",
-   "campeonato": "Copa Intercontinental",
-   "fase": "Terceira fase",
-   "estadio": "Jassim Bin Hamad",
-   "canais": [
-    {
-     "nome": "Globo",
-     "app": "com.globo.globotv",
-     "link": "https://globoplay.globo.com/v/14321336/"
-    },
-    {
-     "nome": "SporTV",
-     "app": "com.globo.globotv",
-     "link": "https://globoplay.globo.com/v/11869976/"
-    }
-   ]
-  },
   {
    "data": "2027-01-10",
    "inicio": "2027-01-10T17:00:00-03:00",
