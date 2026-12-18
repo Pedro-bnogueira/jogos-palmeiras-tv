@@ -1,6 +1,6 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-12-17T21:42:14-03:00",
+ "gerado": "2026-12-18T12:48:45-03:00",
  "jogos": [
   {
    "data": "2027-01-10",
@@ -45,20 +45,20 @@
   {
    "data": "2027-01-24",
    "inicio": null,
-   "mandante": "Flamengo",
-   "visitante": "Palmeiras",
-   "campeonato": "Supercopa do Brasil",
-   "fase": "Final",
+   "mandante": "Palmeiras",
+   "visitante": "Ferroviária",
+   "campeonato": "Campeonato Paulista",
+   "fase": "Primeira fase",
    "estadio": null,
    "canais": []
   },
   {
    "data": "2027-01-24",
    "inicio": null,
-   "mandante": "Palmeiras",
-   "visitante": "Ferroviária",
-   "campeonato": "Campeonato Paulista",
-   "fase": "Primeira fase",
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras",
+   "campeonato": "Supercopa do Brasil",
+   "fase": "Final",
    "estadio": null,
    "canais": []
   },
@@ -93,8 +93,8 @@
    "canais": []
   },
   {
-   "data": "2027-02-17",
-   "inicio": null,
+   "data": "2027-02-18",
+   "inicio": "2027-02-18T21:30:00-03:00",
    "mandante": "Boca Juniors",
    "visitante": "Palmeiras",
    "campeonato": "Recopa Sul-Americana",
@@ -103,8 +103,8 @@
    "canais": []
   },
   {
-   "data": "2027-02-24",
-   "inicio": null,
+   "data": "2027-02-25",
+   "inicio": "2027-02-25T21:30:00-03:00",
    "mandante": "Palmeiras",
    "visitante": "Boca Juniors",
    "campeonato": "Recopa Sul-Americana",
