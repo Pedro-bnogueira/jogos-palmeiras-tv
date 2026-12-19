@@ -1,6 +1,6 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-12-19T16:08:24-03:00",
+ "gerado": "2026-12-19T20:54:22-03:00",
  "jogos": [
   {
    "data": "2027-01-10",
@@ -45,6 +45,16 @@
   {
    "data": "2027-01-24",
    "inicio": null,
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras",
+   "campeonato": "Supercopa do Brasil",
+   "fase": "Final",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-01-24",
+   "inicio": null,
    "mandante": "Palmeiras",
    "visitante": "Ferroviária",
    "campeonato": "Campeonato Paulista",
@@ -53,12 +63,12 @@
    "canais": []
   },
   {
-   "data": "2027-01-24",
+   "data": "2027-01-27",
    "inicio": null,
-   "mandante": "Flamengo",
-   "visitante": "Palmeiras",
-   "campeonato": "Supercopa do Brasil",
-   "fase": "Final",
+   "mandante": "Palmeiras",
+   "visitante": "Fortaleza",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
    "estadio": null,
    "canais": []
   },
@@ -73,6 +83,16 @@
    "canais": []
   },
   {
+   "data": "2027-02-03",
+   "inicio": null,
+   "mandante": "Cruzeiro",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
    "data": "2027-02-06",
    "inicio": "2027-02-06T17:00:00-03:00",
    "mandante": "São Paulo",
@@ -83,12 +103,32 @@
    "canais": []
   },
   {
+   "data": "2027-02-10",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Vasco",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
    "data": "2027-02-14",
    "inicio": "2027-02-14T17:00:00-03:00",
    "mandante": "Palmeiras",
    "visitante": "Bragantino",
    "campeonato": "Campeonato Paulista",
    "fase": "Primeira fase",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-02-17",
+   "inicio": null,
+   "mandante": "Juventude",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
    "estadio": null,
    "canais": []
   },
@@ -110,6 +150,346 @@
    "campeonato": "Recopa Sul-Americana",
    "fase": "Final",
    "estadio": "Nubank Parque",
+   "canais": []
+  },
+  {
+   "data": "2027-03-10",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Mirassol",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-03-14",
+   "inicio": null,
+   "mandante": "Santos",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-03-21",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Flamengo",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-03-31",
+   "inicio": null,
+   "mandante": "Vila Nova",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-04-04",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Athletico-PR",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-04-11",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Corinthians",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-04-18",
+   "inicio": null,
+   "mandante": "Novorizontino",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-04-25",
+   "inicio": null,
+   "mandante": "Vitória",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-05-02",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Atlético-MG",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-05-09",
+   "inicio": null,
+   "mandante": "Bragantino",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-05-16",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "São Paulo",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-05-23",
+   "inicio": null,
+   "mandante": "Fluminense",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-05-30",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Grêmio",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-06-06",
+   "inicio": null,
+   "mandante": "Coritiba",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-06-16",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Bahia",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-07-28",
+   "inicio": null,
+   "mandante": "Fortaleza",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-08-01",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Cruzeiro",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-08-04",
+   "inicio": null,
+   "mandante": "Vasco",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-08-08",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Juventude",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-08-15",
+   "inicio": null,
+   "mandante": "Mirassol",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-08-25",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Santos",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-09-01",
+   "inicio": null,
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-09-05",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Vila Nova",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-09-12",
+   "inicio": null,
+   "mandante": "Athletico-PR",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-09-19",
+   "inicio": null,
+   "mandante": "Corinthians",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-10-06",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Novorizontino",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-10-10",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Vitória",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-10-17",
+   "inicio": null,
+   "mandante": "Atlético-MG",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-10-24",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Bragantino",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-10-27",
+   "inicio": null,
+   "mandante": "São Paulo",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-11-03",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Fluminense",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-11-21",
+   "inicio": null,
+   "mandante": "Grêmio",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-11-28",
+   "inicio": null,
+   "mandante": "Palmeiras",
+   "visitante": "Coritiba",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
+   "canais": []
+  },
+  {
+   "data": "2027-12-01",
+   "inicio": null,
+   "mandante": "Bahia",
+   "visitante": "Palmeiras",
+   "campeonato": "Campeonato Brasileiro",
+   "fase": "Fase única",
+   "estadio": null,
    "canais": []
   }
  ]
