@@ -1,6 +1,6 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-12-18T21:36:32-03:00",
+ "gerado": "2026-12-19T12:01:14-03:00",
  "jogos": [
   {
    "data": "2027-01-10",
@@ -45,20 +45,20 @@
   {
    "data": "2027-01-24",
    "inicio": null,
-   "mandante": "Flamengo",
-   "visitante": "Palmeiras",
-   "campeonato": "Supercopa do Brasil",
-   "fase": "Final",
+   "mandante": "Palmeiras",
+   "visitante": "Ferroviária",
+   "campeonato": "Campeonato Paulista",
+   "fase": "Primeira fase",
    "estadio": null,
    "canais": []
   },
   {
    "data": "2027-01-24",
    "inicio": null,
-   "mandante": "Palmeiras",
-   "visitante": "Ferroviária",
-   "campeonato": "Campeonato Paulista",
-   "fase": "Primeira fase",
+   "mandante": "Flamengo",
+   "visitante": "Palmeiras",
+   "campeonato": "Supercopa do Brasil",
+   "fase": "Final",
    "estadio": null,
    "canais": []
   },
