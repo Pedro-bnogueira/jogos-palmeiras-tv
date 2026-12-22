@@ -1,6 +1,6 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-12-21T16:06:59-03:00",
+ "gerado": "2026-12-21T23:42:20-03:00",
  "jogos": [
   {
    "data": "2027-01-10",
@@ -50,7 +50,16 @@
    "campeonato": "Supercopa do Brasil",
    "fase": "Final",
    "estadio": null,
-   "canais": []
+   "canais": [
+    {
+     "nome": "Globo",
+     "app": "com.globo.globotv"
+    },
+    {
+     "nome": "SporTV",
+     "app": "com.globo.globotv"
+    }
+   ]
   },
   {
    "data": "2027-01-24",
