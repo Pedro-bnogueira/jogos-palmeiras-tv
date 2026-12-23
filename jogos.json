@@ -1,10 +1,10 @@
 {
  "time": "Palmeiras",
- "gerado": "2026-12-22T13:53:44-03:00",
+ "gerado": "2026-12-22T22:27:11-03:00",
  "jogos": [
   {
-   "data": "2027-01-10",
-   "inicio": "2027-01-10T17:00:00-03:00",
+   "data": "2027-01-09",
+   "inicio": "2027-01-09T20:30:00-03:00",
    "mandante": "Capivariano",
    "visitante": "Palmeiras",
    "campeonato": "Campeonato Paulista",
@@ -14,7 +14,7 @@
   },
   {
    "data": "2027-01-13",
-   "inicio": "2027-01-13T17:00:00-03:00",
+   "inicio": "2027-01-13T19:30:00-03:00",
    "mandante": "Palmeiras",
    "visitante": "Santos",
    "campeonato": "Campeonato Paulista",
@@ -23,8 +23,8 @@
    "canais": []
   },
   {
-   "data": "2027-01-17",
-   "inicio": null,
+   "data": "2027-01-16",
+   "inicio": "2027-01-16T20:30:00-03:00",
    "mandante": "Primavera-SP",
    "visitante": "Palmeiras",
    "campeonato": "Campeonato Paulista",
@@ -33,8 +33,8 @@
    "canais": []
   },
   {
-   "data": "2027-01-20",
-   "inicio": "2027-01-20T17:00:00-03:00",
+   "data": "2027-01-21",
+   "inicio": "2027-01-21T19:30:00-03:00",
    "mandante": "Guarani",
    "visitante": "Palmeiras",
    "campeonato": "Campeonato Paulista",
@@ -44,12 +44,12 @@
   },
   {
    "data": "2027-01-24",
-   "inicio": null,
+   "inicio": "2027-01-24T16:00:00-03:00",
    "mandante": "Flamengo",
    "visitante": "Palmeiras",
    "campeonato": "Supercopa do Brasil",
    "fase": "Final",
-   "estadio": null,
+   "estadio": "Mané Garrincha",
    "canais": [
     {
      "nome": "Globo",
@@ -83,7 +83,7 @@
   },
   {
    "data": "2027-01-31",
-   "inicio": "2027-01-31T17:00:00-03:00",
+   "inicio": "2027-01-31T16:00:00-03:00",
    "mandante": "Palmeiras",
    "visitante": "Corinthians",
    "campeonato": "Campeonato Paulista",
@@ -103,7 +103,7 @@
   },
   {
    "data": "2027-02-06",
-   "inicio": "2027-02-06T17:00:00-03:00",
+   "inicio": "2027-02-06T16:00:00-03:00",
    "mandante": "São Paulo",
    "visitante": "Palmeiras",
    "campeonato": "Campeonato Paulista",
@@ -123,7 +123,7 @@
   },
   {
    "data": "2027-02-14",
-   "inicio": "2027-02-14T17:00:00-03:00",
+   "inicio": "2027-02-14T20:30:00-03:00",
    "mandante": "Palmeiras",
    "visitante": "Bragantino",
    "campeonato": "Campeonato Paulista",
